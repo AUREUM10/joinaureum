@@ -2,15 +2,9 @@
 window.AUREUM_BOOKED = {
   "workshop-1": {
     "name": "Claude for Your Business",
-    "when": "Sunday 17 January 2027, 12:00 to 16:00",
+    "when": "Sunday 24 January 2027, 12:00 to 16:00",
     "bring": "Your laptop, a Claude Pro subscription and one repetitive business task you'd love to get rid of.",
     "price": 250
-  },
-  "workshop-2": {
-    "name": "Claude Code: Build & Launch Your Own App",
-    "when": "Sunday 24 January 2027, 10:00 to 17:00, lunch included",
-    "bring": "Your laptop, a Claude Pro subscription and an idea you'd like to bring to life. Claude Max is optional and gives you more room on a full day of building. We'll send you a setup guide two weeks before, so you arrive ready to build.",
-    "price": 350
   },
   "workshop-3": {
     "name": "AI for Ads & Marketing",
@@ -19,16 +13,10 @@ window.AUREUM_BOOKED = {
     "price": 250
   },
   "programme": {
-    "name": "Complete 3-workshop programme",
-    "when": "All three workshops: 17 Jan, 24 Jan, 31 Jan",
+    "name": "Both workshops together",
+    "when": "Both workshops: 24 Jan, 31 Jan",
     "bring": "Your laptop, a Claude Pro subscription and one repetitive business task you'd love to get rid of.",
-    "price": 700
-  },
-  "early": {
-    "name": "Early bird: first 5 programme places",
-    "when": "All three workshops: 17 Jan, 24 Jan, 31 Jan",
-    "bring": "Your laptop, a Claude Pro subscription and one repetitive business task you'd love to get rid of.",
-    "price": 580
+    "price": 450
   },
   "coffee-15-nov": {
     "name": "Aureum Sunday Coffee",
