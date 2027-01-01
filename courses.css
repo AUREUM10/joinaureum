@@ -1,16 +1,16 @@
 /* Opmaak van de cursuspagina's (courses + workshop-1/2/3), ontwerp 28 dec 2026.
    Staat los van style.css, zodat de rest van de site er niets van merkt. */
 :root{
-  --cx-ink:#382313; --cx-soft:#6E5138; --cx-cream:#F2ECE4; --cx-white:#fff;
-  --cx-dark:#3A2414; --cx-amber:#F2A33C; --cx-amber-d:#E08F22; --cx-line:#CDBFAE;
+  --cx-ink:#F7F5F0; --cx-soft:rgba(247,245,240,.72); --cx-cream:#17222D; --cx-white:#101820; --cx-night:#101820;
+  --cx-dark:#0B1117; --cx-amber:#C2A062; --cx-amber-d:#AD8B4D; --cx-line:rgba(194,160,98,.45);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cx-white);color:var(--cx-ink);
-  font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body.cx-page{margin:0;background:var(--cx-white);color:var(--cx-ink);font-size:16px;line-height:1.6;padding-top:4.2rem}
+.cx-page main, .cx-page section{position:relative}
 img{display:block;max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.12;margin:0;text-wrap:balance}
+.cx-page a{color:inherit}
+.cx-page h1,.cx-page h2,.cx-page h3{font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.12;margin:0;text-wrap:balance}
 p{margin:0}
 .cx-in{max-width:1120px;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
 .cx-sec{padding:clamp(3rem,7vw,5.5rem) 0}
@@ -19,22 +19,21 @@ p{margin:0}
 .cx-sec h2{font-size:clamp(1.7rem,3.2vw,2.35rem);margin-bottom:clamp(1.4rem,3vw,2.2rem)}
 
 /* kop */
-.cx-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;
-  max-width:1120px;margin:0 auto;padding:1.1rem clamp(1.25rem,5vw,3rem)}
-.cx-logo{font-family:Didot,"Bodoni MT","Playfair Display",Georgia,serif;font-size:1.15rem;letter-spacing:.14em;text-decoration:none}
-.cx-nav{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-size:.82rem}
+.cx-nav{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;max-width:1120px;margin:0 auto;padding:1rem clamp(1.25rem,5vw,3rem);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase}
+.cx-nav:empty{display:none}
+.cx-nav a{text-decoration:none;opacity:.8}
 .cx-nav a{text-underline-offset:4px}
 .cx-nav a:hover{color:var(--cx-amber-d)}
 
 /* knop */
-.cx-btn{display:inline-block;background:var(--cx-amber);color:var(--cx-ink);font-weight:600;font-size:.88rem;
-  padding:.85rem 1.35rem;border-radius:3px;text-decoration:none;transition:background .15s}
-.cx-btn:hover{background:var(--cx-amber-d)}
-.cx-btn.dark{background:var(--cx-dark);color:#fff}
-.cx-btn.dark:hover{background:#000}
+.cx-btn{display:inline-block;background:var(--cx-amber);color:var(--cx-night);font-weight:600;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;
+  padding:1.05rem 1.9rem;border-radius:2px;border:1px solid var(--cx-amber);text-decoration:none;transition:background .2s,color .2s}
+.cx-btn:hover{background:transparent;color:var(--cx-amber)}
+.cx-btn.dark{background:transparent;color:var(--cx-amber)}
+.cx-btn.dark:hover{background:var(--cx-amber);color:var(--cx-night)}
 .cx-btn.soon{background:transparent;border:1px solid currentColor;font-weight:500}
 .cx-small{font-size:.8rem;color:var(--cx-soft)}
-.cx-dark .cx-small{color:#D9C9B6}
+.cx-dark .cx-small{color:#D3CEC2}
 
 /* hero */
 .cx-hero{display:grid;grid-template-columns:1.1fr 1fr;max-width:1120px;margin:0 auto;background:var(--cx-cream)}
@@ -47,7 +46,7 @@ p{margin:0}
 .cx-hero.flip .ph{order:-1}
 
 /* de drie zondagen */
-.cx-row{display:grid;grid-template-columns:11rem 1fr 13rem;gap:1.5rem;padding:1.6rem 0;border-top:1px solid var(--cx-ink)}
+.cx-row{display:grid;grid-template-columns:11rem 1fr 13rem;gap:1.5rem;padding:1.6rem 0;border-top:1px solid var(--cx-line)}
 .cx-row .when b{display:block;font-size:.84rem;font-weight:600}
 .cx-row .when span{font-size:.82rem;color:var(--cx-soft)}
 .cx-row h3{font-size:1.45rem;margin-bottom:.5rem}
@@ -56,7 +55,7 @@ p{margin:0}
 .cx-row .what p{font-size:.95rem;max-width:34rem}
 .cx-row .what p+p{margin-top:.45rem;color:var(--cx-soft)}
 .cx-row .buy{display:flex;flex-direction:column;align-items:flex-start;gap:.55rem}
-.cx-price{font-family:Fraunces,Georgia,serif;font-size:1.6rem;line-height:1}
+.cx-price{font-family:'Libre Caslon Text',Georgia,serif;font-size:1.6rem;line-height:1;color:var(--cx-amber)}
 .cx-more{font-size:.82rem;text-underline-offset:4px}
 
 /* trainers */
@@ -72,15 +71,15 @@ p{margin:0}
 .cx-deal .l{display:flex;flex-direction:column;align-items:flex-start;gap:1.1rem}
 .cx-deal p{font-size:.95rem;max-width:30rem}
 .cx-list{list-style:none;margin:0;padding:0}
-.cx-list li{padding:.95rem 0;border-top:1px solid rgba(255,255,255,.28);font-size:.95rem}
-.cx-list li:last-child{border-bottom:1px solid rgba(255,255,255,.28)}
+.cx-list li{padding:.95rem 0;border-top:1px solid rgba(194,160,98,.35);font-size:.95rem}
+.cx-list li:last-child{border-bottom:1px solid rgba(194,160,98,.35)}
 .cx-aside h3{font-size:1.35rem;margin-bottom:.7rem}
 .cx-aside a{display:inline-block;margin-top:.8rem;font-weight:600;font-size:.9rem;text-underline-offset:4px}
 
 /* kolommen met streep erboven */
 .cx-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
 .cx-cols.four{grid-template-columns:repeat(4,1fr)}
-.cx-cols>div{border-top:1px solid var(--cx-ink);padding-top:.9rem}
+.cx-cols>div{border-top:1px solid var(--cx-line);padding-top:.9rem}
 .cx-cols h3{font-size:1.15rem;margin-bottom:.5rem}
 .cx-cols p{font-size:.92rem}
 .cx-cols.four>div{font-size:.98rem;font-weight:500}
@@ -94,7 +93,7 @@ p{margin:0}
 .cx-trainer h2{margin-bottom:.9rem}
 .cx-trainer>p,.cx-trainer .cx-in>p{max-width:36rem}
 .cx-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:2rem;max-width:44rem}
-.cx-stats b{display:block;font-family:Fraunces,Georgia,serif;font-weight:400;font-size:2.1rem;line-height:1.1}
+.cx-stats b{color:var(--cx-amber);display:block;font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:2.1rem;line-height:1.1}
 .cx-stats span{font-size:.85rem;color:var(--cx-soft)}
 
 /* foto + tekst */
@@ -104,14 +103,15 @@ p{margin:0}
 .cx-split p{max-width:30rem}
 
 /* koffieband */
-.cx-coffee{background:var(--cx-amber);padding:2.2rem 0}
+.cx-coffee{background:var(--cx-amber);color:var(--cx-night);padding:2.2rem 0}
+.cx-coffee .cx-btn{background:var(--cx-night);color:var(--cx-ink);border-color:var(--cx-night)}
 .cx-coffee .cx-in{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
 .cx-coffee h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:.35rem}
 .cx-coffee p{font-size:.92rem}
 
-.cx-foot{padding:1.4rem 0;font-size:.78rem;color:var(--cx-soft)}
+.cx-foot{padding-top:1.4rem;padding-bottom:1.4rem;font-size:.78rem;color:var(--cx-soft)}
 .cx-foot a{text-underline-offset:3px}
-.cx-dark .cx-foot{color:#D9C9B6;padding:2.5rem 0 0}
+.cx-dark .cx-foot{color:#D3CEC2;padding:2.5rem 0 0}
 
 @media (max-width:820px){
   .cx-hero,.cx-deal,.cx-split,.cx-people{grid-template-columns:1fr}
@@ -127,3 +127,11 @@ p{margin:0}
 }
 .cx-hero .ph img[src*="maroussia"]{object-position:72% 15%}
 .cx-person img[src*="maroussia"]{object-position:75% 15%}
+
+.cx-page .cx-sec h2, .cx-page .cx-hero h1{color:var(--cx-ink)}
+.cx-page .cx-hero{border:1px solid rgba(247,245,240,.09)}
+.cx-page .cx-more, .cx-page .cx-note a, .cx-page .cx-aside a{color:var(--cx-amber)}
+.cx-page section.cx-hero{padding:0}
+.cx-page section.cx-sec{padding:clamp(3rem,7vw,5.5rem) 0}
+.cx-page .cx-hero .ph img{height:100%}
+.cx-page .cx-coffee{padding:2.2rem 0}

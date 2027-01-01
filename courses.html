@@ -20,8 +20,9 @@
 <link rel="icon" href="logo-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="courses.css?v=202701011510" />
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Archivo:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css?v=202701011639" />
+<link rel="stylesheet" href="courses.css?v=202701011639" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -86,11 +87,20 @@
 }
 </script>
 </head>
-<body>
-<header class="cx-top">
-  <a href="/" class="cx-logo">AUREUM</a>
-  <nav class="cx-nav"><a href="about">Our story</a><a href="events">Events</a><a href="#workshops">AI courses</a><a href="membership">Membership</a><a href="blog">Blog</a></nav>
-</header>
+<body class="cx-page">
+<div class="wrap">
+  <header id="topbar" class="solid">
+    <a href="/" class="brand"><img src="logo-wordmark.png" alt="Aureum" width="238" height="49" /></a>
+    <nav class="links">
+      <a href="about" class="hide-sm">Our Story</a>
+      <a href="events" class="hide-sm">Events</a>
+      <a href="courses" class="hide-sm active">AI Courses</a>
+      <a href="membership" class="hide-sm">Membership</a>
+      <a href="blog" class="hide-sm">Blog</a>
+      <a href="courses#book" class="nav-cta">Book a seat</a>
+    </nav>
+  </header>
+  <nav class="cx-nav"></nav>
 <section class="cx-hero">
   <div class="tx">
     <h1>Stop experimenting with AI. Start putting it to work.</h1>
@@ -162,7 +172,26 @@
   <div><h2>Not sure yet? Have a coffee with us first.</h2><p>Sunday Coffee, 10 January, €20. Tell us what you want to build and ask us anything.</p></div>
   <a class="cx-btn dark" href="https://luma.com/ojau351p" target="_blank" rel="noopener">Join the coffee</a>
 </div></section>
-<footer class="cx-foot"><div class="cx-in">The Aureum Club, a non-profit in Amsterdam. info@joinaureum.com. Not affiliated with Anthropic or Meta.</div></footer>
+<div class="cx-foot cx-in">The Aureum Club, a non-profit in Amsterdam. info@joinaureum.com. Not affiliated with Anthropic or Meta.</div>
+  <footer>
+    <img class="flogo" src="logo-wordmark.png" alt="Aureum" width="238" height="49" />
+    <nav class="fnav">
+      <a href="about">Our Story</a>
+      <a href="events">Events</a>
+      <a href="courses">AI Courses</a>
+      <a href="membership">Membership</a>
+      <a href="blog">Blog</a>
+      <a href="/#join">Join the List</a>
+    </nav>
+    <div class="meta">
+      <a href="https://www.instagram.com/joinaureum/" target="_blank" rel="noopener">@joinaureum</a>
+      <span class="dot">&middot;</span> <a href="https://www.linkedin.com/company/aureum-club/" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="dot">&middot;</span> <a href="mailto:info@joinaureum.com">info@joinaureum.com</a> <span class="dot">&middot;</span> Amsterdam
+    </div>
+    <!-- Zodra de stichting is ingeschreven hoort het KvK-nummer hier (wettelijk verplicht). -->
+    <div class="fine">&copy; <span data-year></span> The Aureum Club. A non-profit for founders &amp; high achievers, Amsterdam.</div>
+  </footer>
+</div>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -185,5 +214,7 @@ document.addEventListener('click', function(e){
   }
 });
 </script>
+<script src="site.js?v=202701011639"></script>
+<script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 </body>
 </html>
